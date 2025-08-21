@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>한빛 레트로 북스토어 | HANBIT RETRO BOOKSTORE</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Do+Hyeon&family=Jua&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="noise-overlay"></div>
+    <div class="scan-line"></div>
+    
+    <div class="container">
+        <header class="header">
+            <div class="neon-sign">
+                <h1 class="main-title">
+                    <span class="letter" data-text="한">한</span>
+                    <span class="letter" data-text="빛">빛</span>
+                    <span class="letter" data-text=" "> </span>
+                    <span class="letter" data-text="레">레</span>
+                    <span class="letter" data-text="트">트</span>
+                    <span class="letter" data-text="로">로</span>
+                    <span class="letter" data-text=" "> </span>
+                    <span class="letter" data-text="북">북</span>
+                    <span class="letter" data-text="스">스</span>
+                </h1>
+                <div class="subtitle-wrapper">
+                    <p class="subtitle typewriter">✨ NEW ARRIVALS 2024 ✨</p>
+                </div>
+            </div>
+            <div class="retro-decorations">
+                <div class="star star-1">★</div>
+                <div class="star star-2">☆</div>
+                <div class="star star-3">★</div>
+                <div class="star star-4">☆</div>
+                <div class="star star-5">★</div>
+            </div>
+        </header>
+
+        <nav class="retro-nav">
+            <div class="search-box">
+                <input type="text" id="searchInput" class="retro-search" placeholder="🔍 도서 검색...">
+                <div class="search-glow"></div>
+            </div>
+            <div class="filter-buttons">
+                <button class="retro-btn active" data-filter="all">전체보기</button>
+                <button class="retro-btn" data-filter="programming">프로그래밍</button>
+                <button class="retro-btn" data-filter="business">비즈니스</button>
+                <button class="retro-btn" data-filter="other">기타</button>
+            </div>
+        </nav>
+
+        <main class="main-content">
+            <div class="books-container">
+                <!-- 왼쪽 컬럼 -->
+                <div class="column left-column">
+                    <article class="book-card floating" data-category="programming">
+                        <div class="book-inner">
+                            <div class="book-cover">
+                                <img src="https://cdn-prod.hanbit.co.kr/books/6b8ef71a-0f8d-46f9-9bc1-e74521f93655.jpg" alt="스프링 6 레시피">
+                                <div class="book-spine"></div>
+                            </div>
+                            <div class="book-info">
+                                <span class="book-number">01</span>
+                                <h2 class="book-title glitch" data-text="스프링 6 레시피(5판)">스프링 6 레시피(5판)</h2>
+                                <p class="book-author">마틴 데이넘, 다니엘 루비오, 조시 롱</p>
+                                <div class="retro-tags">
+                                    <span class="retro-tag blink">HOT</span>
+                                    <span class="retro-tag">Spring</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="book-card floating" data-category="other">
+                        <div class="book-inner">
+                            <div class="book-cover">
+                                <img src="https://cdn-prod.hanbit.co.kr/books/1474a88f-8fa2-44be-b4a6-045e68490823.jpg" alt="형용사의 쓸모">
+                                <div class="book-spine"></div>
+                            </div>
+                            <div class="book-info">
+                                <span class="book-number">02</span>
+                                <h2 class="book-title glitch" data-text="형용사의 쓸모">형용사의 쓸모</h2>
+                                <p class="book-author">김범준</p>
+                                <div class="retro-tags">
+                                    <span class="retro-tag">인문</span>
+                                    <span class="retro-tag">에세이</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="book-card floating" data-category="business">
+                        <div class="book-inner">
+                            <div class="book-cover">
+                                <img src="https://cdn-prod.hanbit.co.kr/books/9614885e-0257-47d6-bca1-fdbc6c44cc86.jpg" alt="피할 수 없는 듣기 싫은 말">
+                                <div class="book-spine"></div>
+                            </div>
+                            <div class="book-info">
+                                <span class="book-number">03</span>
+                                <h2 class="book-title glitch" data-text="피할 수 없는 듣기 싫은 말 백배 활용법">피할 수 없는 듣기 싫은 말 백배 활용법</h2>
+                                <p class="book-author">이윤경</p>
+                                <div class="retro-tags">
+                                    <span class="retro-tag">자기계발</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="book-card floating" data-category="other">
+                        <div class="book-inner">
+                            <div class="book-cover">
+                                <img src="https://cdn-prod.hanbit.co.kr/books/d750ea4b-5b04-4b39-b6a9-2d379b2f81ba.jpg" alt="AI 디지털 수업">
+                                <div class="book-spine"></div>
+                            </div>
+                            <div class="book-info">
+                                <span class="book-number">04</span>
+                                <h2 class="book-title glitch" data-text="요즘 교사를 위한 AI 디지털 수업 설계 가이드">요즘 교사를 위한 AI 디지털 수업 설계 가이드</h2>
+                                <p class="book-author">김진관, 김상섭, 이대형, 이상선, 윤신영</p>
+                                <div class="retro-tags">
+                                    <span class="retro-tag blink">NEW</span>
+                                    <span class="retro-tag">AI</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="book-card floating" data-category="business">
+                        <div class="book-inner">
+                            <div class="book-cover">
+                                <img src="https://cdn-prod.hanbit.co.kr/books/232acb73-02d9-46b1-acf4-a3d8b707bf2f.jpg" alt="실무 엑셀">
+                                <div class="book-spine"></div>
+                            </div>
+                            <div class="book-info">
+                                <span class="book-number">05</span>
+                                <h2 class="book-title glitch" data-text="회사에서 바로 통하는 실무 엑셀 파워포인트 워드 한글">회사에서 바로 통하는 실무 엑셀 파워포인트 워드 한글</h2>
+                                <p class="book-author">전미진, 이화진, 신면철</p>
+                                <div class="retro-tags">
+                                    <span class="retro-tag">Office</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- 오른쪽 컬럼 -->
+                <div class="column right-column">
+                    <article class="book-card floating" data-category="programming">
+                        <div class="book-inner">
+                            <div class="book-cover">
+                                <img src="https://cdn-prod.hanbit.co.kr/books/711b3477-10a5-4d0b-bb79-ec660340adc0.jpg" alt="오토캐드">
+                                <div class="book-spine"></div>
+                            </div>
+                            <div class="book-info">
+                                <span class="book-number">06</span>
+                                <h2 class="book-title glitch" data-text="회사에서 바로 통하는 오토캐드 AutoCAD 2026">회사에서 바로 통하는 오토캐드 AutoCAD 2026</h2>
+                                <p class="book-author">심미현</p>
+                                <div class="retro-tags">
+                                    <span class="retro-tag">CAD</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="book-card floating" data-category="programming">
+                        <div class="book-inner">
+                            <div class="book-cover">
+                                <img src="https://cdn-prod.hanbit.co.kr/books/f772b3f3-9b69-47c4-825b-07495aac2d9e.jpg" alt="회로이론">
+                                <div class="book-spine"></div>
+                            </div>
+                            <div class="book-info">
+                                <span class="book-number">07</span>
+                                <h2 class="book-title glitch" data-text="회로이론(12판)">회로이론(12판)</h2>
+                                <p class="book-author">James W. Nilsson, Susan A. Riedel</p>
+                                <div class="retro-tags">
+                                    <span class="retro-tag">공학</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="book-card floating" data-category="business">
+                        <div class="book-inner">
+                            <div class="book-cover">
+                                <img src="https://cdn-prod.hanbit.co.kr/books/e2d0febe-d2b0-4584-93f6-ab07aa935508.png" alt="유튜브">
+                                <div class="book-spine"></div>
+                            </div>
+                            <div class="book-info">
+                                <span class="book-number">08</span>
+                                <h2 class="book-title glitch" data-text="구스마일의 월 1,000만 원 버는 유튜브 첫걸음 가이드북">구스마일의 월 1,000만 원 버는 유튜브 첫걸음 가이드북</h2>
+                                <p class="book-author">구스마일(구태한)</p>
+                                <div class="retro-tags">
+                                    <span class="retro-tag blink">BEST</span>
+                                    <span class="retro-tag">YouTube</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="book-card floating" data-category="business">
+                        <div class="book-inner">
+                            <div class="book-cover">
+                                <div class="placeholder-cover">
+                                    <span class="placeholder-text">📚</span>
+                                </div>
+                                <div class="book-spine"></div>
+                            </div>
+                            <div class="book-info">
+                                <span class="book-number">09</span>
+                                <h2 class="book-title glitch" data-text="보고서 기획서 고민 없이 시작해서 30분 만에 끝내주는 프롬프트 책">보고서 기획서 고민 없이 시작해서 30분 만에 끝내주는 프롬프트 책</h2>
+                                <p class="book-author">박경수</p>
+                                <div class="retro-tags">
+                                    <span class="retro-tag">AI</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="book-card floating" data-category="other">
+                        <div class="book-inner">
+                            <div class="book-cover">
+                                <div class="placeholder-cover">
+                                    <span class="placeholder-text">🗾</span>
+                                </div>
+                                <div class="book-spine"></div>
+                            </div>
+                            <div class="book-info">
+                                <span class="book-number">10</span>
+                                <h2 class="book-title glitch" data-text="리얼 일본 소도시 2025~2026(개정판)">리얼 일본 소도시 2025~2026(개정판)</h2>
+                                <p class="book-author">정꽃나래, 정꽃보라</p>
+                                <div class="retro-tags">
+                                    <span class="retro-tag">여행</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </main>
+
+        <footer class="retro-footer">
+            <div class="footer-content">
+                <div class="marquee">
+                    <span>★ 한빛출판네트워크 신간 도서 ★ HANBIT RETRO BOOKSTORE ★ 2024 NEW ARRIVALS ★</span>
+                    <span>★ 한빛출판네트워크 신간 도서 ★ HANBIT RETRO BOOKSTORE ★ 2024 NEW ARRIVALS ★</span>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
